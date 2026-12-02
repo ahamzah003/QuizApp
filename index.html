@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <section id="start-screen">
+            <h1>Quiz App</h1>
+            <p>Answer 10 questions. You have 15 seconds for each question.</p>
+            <p>Best score: <span id="best-score">0</span>/10</p>
+            <form id="start-form">
+                <label for="category">Category</label>
+                <select id="category">
+                    <option value="">Any category</option>
+                    <option value="9">General Knowledge</option>
+                    <option value="17">Science &amp; Nature</option>
+                    <option value="18">Computers</option>
+                    <option value="19">Mathematics</option>
+                    <option value="22">Geography</option>
+                    <option value="23">History</option>
+                </select>
+                <label for="difficulty">Difficulty</label>
+                <select id="difficulty">
+                    <option value="">Any difficulty</option>
+                    <option value="easy">Easy</option>
+                    <option value="medium">Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+                <button id="start-button" type="submit">Start Quiz</button>
+            </form>
+            <p id="status" aria-live="polite"></p>
+            <button id="retry-button" hidden>Try again</button>
+        </section>
+        <section id="quiz-screen" hidden>
+            <div class="quiz-info">
+                <span id="progress"></span>
+                <span>Score: <span id="score">0</span></span>
+                <span>Time: <span id="timer">15</span>s</span>
+            </div>
+            <h2 id="question"></h2>
+            <div id="answers"></div>
+            <p id="feedback" aria-live="polite"></p>
+            <button id="next-button" disabled>Next</button>
+        </section>
+        <section id="results-screen" hidden>
+            <h1>Quiz Results</h1>
+            <p id="final-score"></p>
+            <p id="percentage"></p>
+            <p id="result-message"></p>
+            <button id="play-again">Play Again</button>
+        </section>
+    </main>
+</body>
+</html>
